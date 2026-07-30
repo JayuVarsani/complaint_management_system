@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply | Smart Complaint Management System for Municipal Services</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Smart <span>CMS</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="index.html#services">Services</a>
+        <a href="apply.html" class="btn btn-primary btn-nav active">Apply</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <div class="container">
+      <div class="form-wrap">
+        <span class="section-label">Complaint Form</span>
+        <h1 class="section-title">Apply for municipal complaint</h1>
+        <p class="section-desc">
+          Enter your details below, then click Apply to open the official complaint form and complete your submission.
+        </p>
+
+        <form id="complaintForm" action="https://form.svhrt.com/6a426a276c249dcd19ee0281" method="get" target="_blank">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email (optional)</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ward">Ward / Area</label>
+              <input type="text" id="ward" name="ward" placeholder="Ward number or area" required>
+            </div>
+            <div class="form-group">
+              <label for="category">Complaint Type</label>
+              <select id="category" name="category" required>
+                <option value="">Select type</option>
+                <option value="waste">Waste & Sanitation</option>
+                <option value="roads">Roads & Infrastructure</option>
+                <option value="water">Water & Utilities</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Complaint Details</label>
+            <textarea id="message" name="message" placeholder="Briefly describe the issue and location landmark" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Apply</button>
+          </div>
+          <p class="form-note">
+            Clicking Apply opens the SurveyHeart form to finish your official submission.
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Smart <span>CMS</span></a>
+          <p>Smart Complaint Management System for Municipal Services — digital support for cleaner and more responsive civic services.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#process">How It Works</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="apply.html">Apply</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Municipal Helpdesk</li>
+            <li>support@smartcms.local</li>
+            <li><a href="apply.html">Submit a complaint</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Copyright © 2026 Smart Complaint Management System for Municipal Services.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+
+    document.getElementById('complaintForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      window.open('https://form.svhrt.com/6a426a276c249dcd19ee0281', '_blank');
+    });
+  </script>
+</body>
+</html>

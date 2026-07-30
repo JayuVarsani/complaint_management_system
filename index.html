@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Complaint Management System for Municipal Services</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Smart <span>CMS</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#process">How It Works</a>
+        <a href="#services">Services</a>
+        <a href="apply.html" class="btn btn-primary btn-nav">Apply</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1 class="hero-brand">Smart Complaint Management System for Municipal Services</h1>
+      <p class="hero-text">
+        A simple digital platform to register, track, and resolve civic complaints for cleaner, safer, and better municipal services.
+      </p>
+      <div class="hero-actions">
+        <a href="apply.html" class="btn btn-primary">Apply Now</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Efficient municipal complaint handling</h2>
+        <p>
+          Smart Complaint Management System for Municipal Services helps citizens report issues related to waste, sanitation, roads, water, and other civic facilities through one easy process.
+        </p>
+        <p>
+          Inspired by organized civic facilities like Care BMW’s structured service model, our system focuses on clear reporting, fast routing, and transparent follow-up for municipal teams and the public.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <strong>24×7</strong>
+          <span>Online complaint access</span>
+        </div>
+        <div class="stat">
+          <strong>Fast</strong>
+          <span>Issue routing to departments</span>
+        </div>
+        <div class="stat">
+          <strong>Track</strong>
+          <span>Status updates for citizens</span>
+        </div>
+        <div class="stat">
+          <strong>Secure</strong>
+          <span>Recorded & accountable flow</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-soft" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Process</span>
+        <h2 class="section-title">How it works</h2>
+        <p class="section-desc">Four simple steps from complaint to resolution.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-item">
+          <div class="process-num">1</div>
+          <h3>Submit</h3>
+          <p>Fill the apply form with your complaint details and location.</p>
+        </div>
+        <div class="process-item">
+          <div class="process-num">2</div>
+          <h3>Register</h3>
+          <p>Your request is logged and shared with the right municipal team.</p>
+        </div>
+        <div class="process-item">
+          <div class="process-num">3</div>
+          <h3>Action</h3>
+          <p>Field staff review and take action on the reported issue.</p>
+        </div>
+        <div class="process-item">
+          <div class="process-num">4</div>
+          <h3>Resolve</h3>
+          <p>Complaint is closed after verification and citizen feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Services</span>
+        <h2 class="section-title">Municipal issues we cover</h2>
+        <p class="section-desc">Report common civic problems through one complaint channel.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service">
+          <h3>Waste & Sanitation</h3>
+          <p>Garbage collection delays, dumping, drainage, and public cleanliness concerns.</p>
+        </div>
+        <div class="service">
+          <h3>Roads & Infrastructure</h3>
+          <p>Potholes, street lights, sidewalk damage, and related public works issues.</p>
+        </div>
+        <div class="service">
+          <h3>Water & Utilities</h3>
+          <p>Water supply, leakage, and other essential municipal utility complaints.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-soft">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2>Ready to register a complaint?</h2>
+          <p>Use our apply form to submit your request. You will be redirected to the official complaint form.</p>
+        </div>
+        <a href="apply.html" class="btn btn-primary">Apply Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Smart <span>CMS</span></a>
+          <p>Smart Complaint Management System for Municipal Services — digital support for cleaner and more responsive civic services.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="apply.html">Apply</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Municipal Helpdesk</li>
+            <li>support@smartcms.local</li>
+            <li><a href="apply.html">Submit a complaint</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Copyright © 2026 Smart Complaint Management System for Municipal Services.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  </script>
+</body>
+</html>
